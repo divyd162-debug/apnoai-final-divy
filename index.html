@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bloom &amp; Brew — Café &amp; Bakery</title>
+<title>Third Wave Coffee – Malad | Student Demo Website</title>
 <style>
-:root{--brand:#C56A45;--brand-dark:#38251E;--ink:#1c1917;--paper:#fffbf5;--muted:#78716c;}
+:root{--brand:#0E6B5E;--brand-dark:#241914;--ink:#1c1917;--paper:#f8f6f2;--muted:#57534e;}
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;}
@@ -25,23 +25,27 @@ h2{font-size:28px;margin-bottom:8px;color:var(--brand-dark);}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;}
 .card{background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:22px;transition:transform .2s,box-shadow .2s;}
 .card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.08);}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:10px;margin-bottom:14px;display:block;}
+.card img.crop-low{object-position:center 78%;}
 .card h3{margin-bottom:8px;font-size:18px;}
 .card p{font-size:14px;color:var(--muted);}
+.card p a{color:var(--brand);font-weight:600;text-decoration:none;}
+.card p a:hover{text-decoration:underline;}
 .btn-small{display:inline-block;margin-top:12px;padding:8px 18px;background:var(--brand);color:#fff;border-radius:999px;text-decoration:none;font-size:13px;font-weight:700;}
 .quote{background:#fff;border-left:4px solid var(--brand);padding:18px 22px;border-radius:8px;margin-bottom:14px;font-style:italic;}
 .quote b{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--muted);}
 .contact-box{background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:26px;}
-.whats-float{position:fixed;bottom:22px;right:22px;width:54px;height:54px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:20;transition:transform .2s;}
+.whats-float{position:fixed;bottom:22px;right:22px;width:54px;height:54px;background:var(--brand);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:20;transition:transform .2s;}
 .whats-float:hover{transform:scale(1.1);}
 footer{background:var(--ink);color:#d6d3d1;padding:34px 6%;text-align:center;font-size:13px;}
-footer a{color:#fdba74;}
+footer a{color:#7dd3c8;}
 @media(max-width:640px){nav ul{gap:12px;}.hero h1{font-size:30px;}section{scroll-margin-top:60px;}footer{padding-bottom:92px;}}
 </style>
 </head>
 <body>
 
 <nav>
-  <div class="logo">Bloom &amp; Brew</div>
+  <div class="logo">Third Wave Coffee – Malad</div>
   <ul>
     <li><a href="#about">About</a></li>
     <li><a href="#menu">Menu</a></li>
@@ -51,50 +55,63 @@ footer a{color:#fdba74;}
 </nav>
 
 <header class="hero">
-  <h1>Freshly Brewed. Beautifully Baked.</h1>
-  <p>Discover handcrafted coffee, freshly baked treats and a welcoming space to make every moment special.</p>
-  <a class="btn" href="#menu">See Today's Menu</a>
+  <h1>Specialty Coffee in Malad West.</h1>
+  <p>Handpicked 100% Arabica coffee roasted in small batches, paired with fresh bakes and café bites at Shreeji Eternity, Malad Link Road.</p>
+  <a class="btn" href="#menu">Explore the Menu</a>
 </header>
 
 <section id="about">
-  <h2>About Us</h2>
-  <p class="sub">Warm coffee, fresh bakes and a welcoming place to unwind.</p>
-  <p>Bloom &amp; Brew is a modern neighbourhood café and bakery offering freshly brewed coffee, freshly baked treats and a comfortable environment. Whether you are stopping in for your morning cup or enjoying a relaxed brunch, we aim to make every visit warm and unhurried. Sit back, enjoy something fresh from the counter and make yourself at home.</p>
+  <h2>About Third Wave Coffee</h2>
+  <p class="sub">From one café in Bengaluru in 2016 to 75+ cafés across India.</p>
+  <p>Third Wave Coffee was founded to introduce India to a thoughtfully brewed cup of coffee. Its selections are sourced directly from Indian producers, handpicked, and roasted in-house in small batches to bring out rich flavours and aromatics. At the Malad West café in Shreeji Eternity on Malad Link Road, guests can enjoy dine-in, takeaway and delivery in a warm space built for conversations and community.</p>
 </section>
 
 <section id="menu">
-  <h2>Our Menu</h2>
-  <p class="sub">Handcrafted favourites for every part of your day.</p>
+  <h2>Café Offerings</h2>
+  <p class="sub">Specialty coffee, fresh bakes and café food. Representative photographs via Unsplash.</p>
   <div class="cards">
-    <div class="card"><h3>Artisan Coffee</h3><p>Freshly brewed coffee prepared using carefully selected beans, offering rich flavours and a satisfying coffee experience.</p></div>
-    <div class="card"><h3>Freshly Baked Treats</h3><p>Delicious croissants, pastries, cakes and other baked favourites prepared to make every visit special.</p></div>
-    <div class="card"><h3>Breakfast &amp; Brunch</h3><p>A selection of delicious breakfast options and satisfying brunch choices for a refreshing start to the day.</p></div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=80" alt="Two cups of latte art and an iced black coffee held together over a wooden café table" width="900" height="600">
+      <h3>Specialty Coffee</h3>
+      <p>100% Arabica espresso classics such as cappuccinos and flat whites, manual craft brews, and cold coffees made from single-origin beans and signature blends.</p>
+    </div>
+    <div class="card">
+      <img class="crop-low" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=80" alt="Freshly baked golden croissants dusted with powdered sugar on dark slate" width="900" height="600">
+      <h3>Fresh Bakes &amp; Pastries</h3>
+      <p>Flaky croissants, pastries, cakes and bakery favourites prepared to pair naturally with your morning espresso or evening coffee break.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=80" alt="Sourdough toast topped with avocado and a fried egg seasoned with chilli flakes" width="900" height="600">
+      <h3>All-Day Food &amp; Breakfast</h3>
+      <p>Breakfast favourites, sandwiches, toasties and café plates suited for a relaxed dine-in meal, quick takeaway or convenient delivery.</p>
+    </div>
   </div>
 </section>
 
 <section id="reviews">
-  <h2>What Customers Say</h2>
-  <p class="sub">Sample testimonials illustrating the guest experience.</p>
-  <div class="quote">"The coffee is smooth and comforting, and the warm pastries make it a lovely stop to start the morning."<b>— Sample Guest Review</b></div>
-  <div class="quote">"A bright, relaxed café with great brunch choices and a comfortable space where it is easy to unwind."<b>— Sample Guest Review</b></div>
+  <h2>Guest Experience &amp; Rating</h2>
+  <p class="sub">The official store page displays a 4.6 ★ Google rating based on 149 reviews (no individual review quotes are published here). Sample highlights below summarize the store listing:</p>
+  <div class="quote">"Dine-in, takeaway and delivery are available daily from 8:00 AM to 11:59 PM at Shreeji Eternity on Malad Link Road."<b>— Sample Highlight (Store Listing Summary, Not a Customer Quote)</b></div>
+  <div class="quote">"Handpicked, small-batch roasted coffee paired with pastries and café plates in a space created for conversations and community."<b>— Sample Highlight (Brand Summary, Not a Customer Quote)</b></div>
 </section>
 
 <section id="contact">
-  <h2>Contact Us</h2>
-  <p class="sub">We'd love to hear from you or welcome you in for a visit.</p>
+  <h2>Contact &amp; Visit</h2>
+  <p class="sub">Third Wave Coffee – Malad branch details. Please confirm availability directly with the café.</p>
   <div class="cards">
-    <div class="card"><h3>WhatsApp</h3><p>Message us for orders and table enquiries.<br>WhatsApp: +91 83698 89291</p></div>
-    <div class="card"><h3>Call Us</h3><p>Reach us directly during operating hours.<br>Phone: <a href="tel:+918369889291">+91 83698 89291</a><br>Hours: Daily, 8:00 AM – 9:00 PM</p></div>
-    <div class="card"><h3>Visit Us</h3><p>Manchubhai Road, Malad East,<br>Mumbai, Maharashtra, India<br>Hours: Daily, 8:00 AM – 9:00 PM</p></div>
+    <div class="card"><h3>Call Us</h3><p>Direct branch phone line during operating hours.<br>Phone: <a href="tel:+919535074641">095350 74641</a></p><a class="btn-small" href="tel:+919535074641">Call Now</a></div>
+    <div class="card"><h3>Visit Us</h3><p>Shop No. 05, Ground Floor, Shreeji Eternity, Malad Link Road, Mithchowki, Malad West, Mumbai, Maharashtra – 400064, India.<br>Hours: Monday to Sunday, 8:00 AM – 11:59 PM.</p></div>
+    <div class="card"><h3>Services &amp; Info</h3><p>Dine-in, takeaway and delivery available. WhatsApp support for 095350 74641 is not confirmed on the official store listing.</p><a class="btn-small" href="https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-shreeji-eternity-malad-mumbai" target="_blank" rel="noopener noreferrer">Official Store Page</a></div>
   </div>
 </section>
 
-<a class="whats-float" href="https://wa.me/918369889291" target="_blank" rel="noopener noreferrer" title="Chat with Bloom &amp; Brew on WhatsApp" aria-label="Chat with Bloom &amp; Brew on WhatsApp">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+<a class="whats-float" href="#contact" title="View contact details" aria-label="View contact details">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
 </a>
 
 <footer>
-  <p>© 2026 Bloom &amp; Brew — Café &amp; Bakery · Manchubhai Road, Malad East, Mumbai, Maharashtra, India · +91 83698 89291 · Daily, 8:00 AM – 9:00 PM</p>
+  <p>© Third Wave Coffee – Malad · Shop No. 05, Ground Floor, Shreeji Eternity, Malad Link Road, Mithchowki, Malad West, Mumbai, Maharashtra – 400064, India · <a href="tel:+919535074641">095350 74641</a> · Monday to Sunday, 8:00 AM – 11:59 PM</p>
+  <p style="margin-top:8px;font-size:12px;">Student assignment demo website — not the official website of, or authorized by, Third Wave Coffee. Official website: <a href="https://www.thirdwavecoffeeroasters.com/" target="_blank" rel="noopener noreferrer">thirdwavecoffeeroasters.com</a></p>
   <!-- STUDENT BRANDING LINE — uncomment karo aur apna naam + access key daalo (Showcase priority + 5 XP):
   <p style="margin-top:8px;font-size:12px">Crafted by <b>[Your Name]</b> · ApnoAI Web Development Intern, October 2026 · <a href="https://apnoai.com">apnoai.com</a> · Verify: apnoai.com/verify?id=[YOUR-ACCESS-KEY]</p>
   -->
